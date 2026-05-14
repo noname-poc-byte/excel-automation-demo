@@ -1,0 +1,66 @@
+# OP 파일명: SPSCE<model_code>.<sub>(<lot>).xlsx
+# 모델 코드 → SPC 양식·고객사 매핑.
+# 모델별 SPC 양식이 동일 layout이라 cell 좌표는 converter가 자동 계산 (n_tcodes/n_points 기반).
+# 신규 모델 추가는 이 파일 한 줄 추가만으로 끝.
+
+models:
+
+  "300AN":
+    customer: "LG이노텍"
+    customer_folder: "(신규)5. LG이노텍"
+    spc_template: "300AN_template.xlsx"
+    spc_sheet: "SPC"
+    n_tcodes: 5
+    n_points: 5
+    op_top_col: "B"
+    op_bot_col: "C"
+    spc_header_row: 4
+    spc_first_data_col: "C"
+
+  "300G6":
+    customer: "MURATA"
+    customer_folder: "(신규)1-2. MURATA"
+    spc_template: "300G6_template.xlsx"
+    spc_sheet: "SPC"
+    n_tcodes: 5
+    n_points: 5
+    op_top_col: "B"
+    op_bot_col: "C"
+    spc_header_row: 4
+    spc_first_data_col: "C"
+
+  "500AL":
+    customer: "QUALCOMM"
+    customer_folder: "(신규)110. QUALCOMM"
+    spc_template: "500AL_template.xlsx"
+    spc_sheet: "SPC"
+    n_tcodes: 4
+    n_points: 5
+    op_top_col: "B"
+    op_bot_col: "C"
+    spc_header_row: 4
+    spc_first_data_col: "C"
+
+  "600D7":
+    customer: "TSMC"
+    customer_folder: "(신규)6. TSMC"
+    spc_template: "600D7_template.xlsx"
+    spc_sheet: "SPC"
+    n_tcodes: 5
+    n_points: 5
+    op_top_col: "B"
+    op_bot_col: "C"
+    spc_header_row: 4
+    spc_first_data_col: "C"
+
+  "600K7":
+    customer: "INTEL"
+    customer_folder: "(신규)9. INTEL"
+    spc_template: "600K7_template.xlsx"
+    spc_sheet: "SPC"
+    n_tcodes: 4
+    n_points: 5
+    op_top_col: "B"
+    op_bot_col: "C"
+    spc_header_row: 4
+    spc_first_data_col: "C"
